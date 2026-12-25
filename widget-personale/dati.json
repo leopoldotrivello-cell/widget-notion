@@ -2,8 +2,8 @@
   "titolo": "Promemoria importanti",
   "aggiornato": "Solo promemoria importanti · 25 dicembre 2026",
   "voci": [
-    { "etichetta": "Kit emergenza", "valore": "Fagioli · 1 gen 2027", "dettaglio": "Scadenza tra 7 giorni" },
     { "etichetta": "Comitiva", "valore": "Sab 26 dic · nessuna", "dettaglio": "Prossima da confermare" },
-    { "etichetta": "Obiettivo mese", "valore": "50 ore", "dettaglio": "Pionierato" }
+    { "etichetta": "Testimonianza pubblica", "valore": "Dom 27 dic · 15:00–18:00", "dettaglio": "Prossima testimonianza" },
+    { "etichetta": "Kit emergenza", "valore": "Fagioli · 1 gen 2027", "dettaglio": "Scadenza tra 7 giorni" }
   ]
 }
