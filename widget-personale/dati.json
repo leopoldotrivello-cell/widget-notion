@@ -1,0 +1,10 @@
+{
+  "titolo": "La mia giornata",
+  "aggiornato": "Aggiornato 25 dicembre 2026",
+  "voci": [
+    { "etichetta": "Comitiva", "valore": "Sab 26 dic · nessuna", "dettaglio": "Questa settimana non c'è" },
+    { "etichetta": "Meteo Mondragone", "valore": "Sab sole · 15 °C", "dettaglio": "Pioggia 0% · vento NNE" },
+    { "etichetta": "Kit emergenza", "valore": "Fagioli · 1 gen 2027", "dettaglio": "Scadenza tra 7 giorni" },
+    { "etichetta": "Obiettivo mese", "valore": "50 ore", "dettaglio": "Pionierato" }
+  ]
+}
