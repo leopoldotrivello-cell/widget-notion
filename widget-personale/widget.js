@@ -1,20 +1,20 @@
-// Widget personale Scriptable v5
-// Grafica bianca stile widget Calendario Apple: sfondo bianco, testo nero/grigio,
-// accenti rosso/verde/blu, carattere di sistema pulito.
+// Widget personale Scriptable v6 — GRAFICA BIANCA
+// Se la prima riga che leggi NON dice "v6 — GRAFICA BIANCA", stai copiando
+// una copia vecchia in cache: fermati e ricarica la pagina.
+// Grafica bianca stile widget Calendario Apple: sfondo bianco, testo
+// nero/grigio, accenti rosso/verde/blu, carattere di sistema.
 // Layout adattivo small/medium/large/extraLarge tramite config.widgetFamily.
 // Dati non sensibili aggiornati da Muse tramite JSON pubblico GitHub Pages.
 // Anti-cache HTTP; cache locale/iCloud solo se la rete fallisce.
 const URL_BASE = "https://leopoldotrivello-cell.github.io/widget-notion/widget-personale/dati.json";
 const NOME_CACHE = "widget-personale-cache-v3.json";
-const VERSIONE_CODICE = "v5";
+const VERSIONE_CODICE = "v6";
 
-// Palette ispirata al widget Calendario Apple (screenshot iPad di Leopoldo)
 const COL = {
   sfondo: new Color("#FFFFFF"),
   nero: new Color("#000000"),
   grigioScuro: new Color("#3C3C43"),
   grigio: new Color("#8E8E93"),
-  grigioChiaro: new Color("#C7C7CC"),
   separatore: new Color("#E5E5EA"),
   rosso: new Color("#FF3B30"),
   verde: new Color("#34C759"),
@@ -84,7 +84,6 @@ function preset(family) {
 }
 function testo(stack, valore, size, colore, peso, destra) {
   const t = stack.addText(String(valore || ""));
-  // Carattere di sistema Apple, come nel widget Calendario
   if (peso === "bold") t.font = Font.boldSystemFont(size);
   else if (peso === "semibold") t.font = Font.semiboldSystemFont(size);
   else if (peso === "medium") t.font = Font.mediumSystemFont(size);
@@ -109,8 +108,8 @@ async function creaWidget() {
   w.setPadding(p.padding, p.padding, p.padding, p.padding);
   w.refreshAfterDate = new Date(Date.now() + 15 * 60 * 1000);
 
-  // Intestazione stile Calendario: etichetta rossa maiuscola + titolo nero
-  testo(w, "PROMEMORIA", p.etichetta, COL.rosso, "bold");
+  // Intestazione stile Calendario + verifica versione inequivocabile
+  testo(w, "PROMEMORIA · V6 BIANCO ✓", p.etichetta, COL.rosso, "bold");
   const intestazione = w.addStack();
   intestazione.layoutHorizontally();
   intestazione.centerAlignContent();
@@ -132,7 +131,6 @@ async function creaWidget() {
     riga.layoutHorizontally();
     riga.centerAlignContent();
 
-    // Barra verticale colorata, come l'indicatore evento nel Calendario
     const barra = riga.addStack();
     barra.backgroundColor = accento;
     barra.cornerRadius = p.barra / 2;
@@ -147,7 +145,6 @@ async function creaWidget() {
     riga.addSpacer();
 
     if (v.dettaglio && family !== "small") {
-      // Dettaglio in pillola tinta chiara, come gli eventi nel Calendario
       const pillola = riga.addStack();
       pillola.backgroundColor = new Color(TINTI[i % TINTI.length]);
       pillola.cornerRadius = 8;
