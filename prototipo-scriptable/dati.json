@@ -1,0 +1,9 @@
+{
+  "titolo": "Prototipo",
+  "aggiornato": "25 dicembre 2026",
+  "voci": [
+    { "etichetta": "Prima informazione", "valore": "Esempio 1", "dettaglio": "Dato dimostrativo" },
+    { "etichetta": "Seconda informazione", "valore": "Esempio 2", "dettaglio": "Modificabile da JSON" },
+    { "etichetta": "Terza informazione", "valore": "Esempio 3", "dettaglio": "Nessun dato reale" }
+  ]
+}
