@@ -1,19 +1,15 @@
-# Prototipo Scriptable
+# Prototipo Scriptable v2
 
-Widget dimostrativo per iPad: legge `dati.json` da GitHub Pages, mostra 3 informazioni, usa cache se la rete o il JSON falliscono.
+Dati dimostrativi letti da `dati.json` su GitHub Pages.
 
-## Installazione su iPad
-1. Installa Scriptable da App Store.
-2. Apri `widget-prototipo.js` in GitHub, copia tutto il codice.
-3. In Scriptable tocca `+`, incolla, rinomina `Prototipo`.
-4. Esegui una volta in Scriptable per anteprima e prima cache.
-5. Schermata Home: aggiungi widget Scriptable medio, tocca/modifica e scegli script `Prototipo`.
+## Correzione cache
+La v2 aggiunge a ogni esecuzione un parametro univoco all'URL (`?v=timestamp`), header `Cache-Control: no-cache`, refresh richiesto dopo 5 minuti e riga di verifica nel widget: `Codice v2 · rete/cache offline · caricato HH:MM:SS`.
+La cache locale viene usata solo se la richiesta di rete fallisce.
 
-## Aggiornare i dati
-Modifica solo `dati.json` in questa cartella: titolo, aggiornato, tre voci con etichetta/valore/dettaglio. Non serve modificare il codice. GitHub Pages può impiegare qualche minuto; iPadOS decide quando aggiornare il widget, il codice chiede refresh dopo circa 30 minuti.
+## Installazione una sola volta
+1. Aprire `widget-prototipo.js` su GitHub Pages e copiare tutto il codice.
+2. In Scriptable aprire lo script `Prototipo`, selezionare tutto il vecchio codice, cancellarlo e incollare il nuovo.
+3. Eseguire lo script una volta: deve comparire `Codice v2` e origine `rete`.
+4. Tornare alla Home e controllare il widget nero.
 
-## Cache ed errori
-Ogni JSON valido viene salvato come `prototipo-scriptable-cache.json` nei documenti Scriptable/iCloud. Se richiesta, timeout o validazione falliscono, il widget mostra cache con dicitura "Ultimi dati salvati". Senza cache mostra messaggio di connessione non disponibile.
-
-## Limiti
-Aggiornamento widget non istantaneo e non garantito da iPadOS; niente interazione complessa nel widget; rete richiesta per dati nuovi; prima prova reale su iPad ancora da fare da Leopoldo.
+Dopo questa sostituzione, gli aggiornamenti dei dati avvengono modificando solo `dati.json`; non serve toccare il codice. iPadOS può comunque ritardare il refresh del widget: la riga con orario di caricamento permette di verificare quando è stato rieseguito.
