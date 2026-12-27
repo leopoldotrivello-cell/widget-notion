@@ -1,10 +1,1 @@
-{
-  "titolo": "Promemoria importanti",
-  "aggiornato": "Solo promemoria importanti · 26 dicembre 2026",
-  "voci": [
-    { "etichetta": "Accompagnare in sala", "valore": "Dom 27 dic · 8:55", "dettaglio": "Domenico e Caterina" },
-    { "etichetta": "Comitiva", "valore": "Oggi sab 26 dic · nessuna", "dettaglio": "Prossima da confermare" },
-    { "etichetta": "Testimonianza pubblica", "valore": "Dom 27 dic · 15:00–18:00", "dettaglio": "Domani" },
-    { "etichetta": "Kit emergenza", "valore": "Fagioli · 1 gen 2027", "dettaglio": "Scadenza tra 6 giorni" }
-  ]
-}
+{"aggiornato":"Solo promemoria importanti · 27 dicembre 2026","titolo":"Promemoria importanti","voci":[{"dettaglio":"Domenico e Caterina","etichetta":"Accompagnare in sala","valore":"Oggi dom 27 dic · 8:55"},{"dettaglio":"Oggi pomeriggio","etichetta":"Testimonianza pubblica","valore":"Oggi dom 27 dic · 15:00–18:00"},{"dettaglio":"Scadenza tra 5 giorni","etichetta":"Kit emergenza","valore":"Fagioli · 1 gen 2027"},{"dettaglio":"Prossima da confermare","etichetta":"Comitiva","valore":"Nessuna programmata"}]}
